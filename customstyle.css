@@ -1,0 +1,12 @@
+.com8{
+    width: 400px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    color-scheme: rgb(0, 0, 110);
+  }
+  .comlist{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    color-scheme: rgb(1, 1, 107);
+    padding-left: 20px;
+  }
